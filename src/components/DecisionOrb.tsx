@@ -251,7 +251,7 @@ export default function DecisionOrb() {
       setQuestionCount(data.questionCount);
 
       if (data.isDecision) {
-        const match = data.response.match(/^DÉCISION:\s*(Oui|Non)\.\s*(.*)/is);
+        const match = data.response.match(/^DÉCISION:\s*(Oui|Non)\.\s*([\s\S]*)/i);
         if (match) {
           setVerdict({ answer: match[1], reason: match[2].trim() });
         } else {
