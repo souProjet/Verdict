@@ -1,36 +1,139 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<div align="center">
 
-## Getting Started
+# ⚖️ Verdict
 
-First, run the development server:
+### **Décide. Maintenant.**
+
+Un assistant décisionnel propulsé par l'IA qui t'aide à trancher tes dilemmes avec une réponse claire : **Oui** ou **Non**.
+
+[Démo](#) · [Installation](#-installation) · [Configuration](#-configuration)
+
+---
+
+<img src="public/logo.svg" alt="Verdict Logo" width="120" />
+
+</div>
+
+## ✨ Concept
+
+Tu hésites ? Tu procrastines ? **Verdict** est là pour trancher.
+
+1. 🎯 **Décris ton dilemme** — texte ou voix
+2. 🧠 **Réponds à 3 questions** — pour clarifier ton contexte
+3. ⚡ **Obtiens un verdict** — catégorique, sans "peut-être"
+
+> *"Dois-je quitter mon job ?"* → **Oui.** Tu es sous-payé et démotivé depuis 2 ans.
+
+---
+
+## 🚀 Fonctionnalités
+
+| Fonctionnalité | Description |
+|----------------|-------------|
+| 🎤 **Reconnaissance vocale** | Whisper API — fonctionne sur tous les navigateurs |
+| 🔊 **Synthèse vocale** | OpenAI TTS — voix naturelle haute qualité |
+| 📳 **Feedback haptique** | Vibrations sur mobile pour chaque interaction |
+| ⚡ **Réponses instantanées** | GPT-4 pour des décisions intelligentes |
+| 🎨 **Interface immersive** | Orbe interactif avec animations fluides |
+| 📱 **PWA** | Installable comme une app native |
+| ♿ **Accessible** | ARIA labels, navigation clavier, lecteurs d'écran |
+
+---
+
+## 🛠 Installation
 
 ```bash
+# Clone le repo
+git clone https://github.com/ton-username/verdict.git
+cd verdict
+
+# Installe les dépendances
+npm install
+
+# Configure l'environnement
+cp .env.example .env.local
+# Édite .env.local avec ta clé API OpenAI
+
+# Lance le serveur de développement
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Ouvre [http://localhost:3000](http://localhost:3000) 🎉
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## ⚙️ Configuration
 
-## Learn More
+Crée un fichier `.env.local` à la racine :
 
-To learn more about Next.js, take a look at the following resources:
+```env
+OPENAI_API_KEY=sk-your-openai-api-key
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+> 💡 Obtiens ta clé sur [platform.openai.com](https://platform.openai.com/api-keys)
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## 🏗 Stack technique
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+<div align="center">
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+| Tech | Usage |
+|:----:|:------|
+| ![Next.js](https://img.shields.io/badge/Next.js-000?logo=nextdotjs&logoColor=white) | Framework React |
+| ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) | Typage statique |
+| ![Tailwind](https://img.shields.io/badge/Tailwind-38B2AC?logo=tailwindcss&logoColor=white) | Styling |
+| ![OpenAI](https://img.shields.io/badge/OpenAI-412991?logo=openai&logoColor=white) | GPT-4, Whisper, TTS |
+
+</div>
+
+---
+
+## 📁 Structure
+
+```
+verdict/
+├── public/
+│   ├── logo.svg          # Logo de l'app
+│   ├── favicon.svg       # Favicon
+│   └── manifest.json     # PWA manifest
+├── src/
+│   ├── app/
+│   │   ├── api/
+│   │   │   ├── decision/ # API GPT-4 pour les décisions
+│   │   │   ├── speak/    # API Text-to-Speech
+│   │   │   └── transcribe/ # API Whisper
+│   │   ├── globals.css   # Styles globaux + animations
+│   │   ├── layout.tsx    # Layout + SEO
+│   │   └── page.tsx      # Page principale
+│   └── components/
+│       ├── DecisionOrb.tsx # Composant principal
+│       └── Icons.tsx       # Bibliothèque d'icônes SVG
+└── .env.local            # Variables d'environnement (non versionné)
+```
+
+---
+
+## 🎨 Design
+
+- **Thème sombre** avec accents violets (#8b5cf6)
+- **Orbe central** animé qui réagit aux états
+- **Glassmorphism** sur les inputs
+- **Animations** fluides avec respect de `prefers-reduced-motion`
+- **Mobile-first** avec adaptations desktop
+
+---
+
+## 📜 Licence
+
+MIT © 2024
+
+---
+
+<div align="center">
+
+**Fait avec 💜 et un peu d'hésitation**
+
+*Qui a été résolue par Verdict.*
+
+</div>
