@@ -1,0 +1,50 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Main gradient -->
+    <linearGradient id="orbGradient" x1="64" y1="64" x2="448" y2="448" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#6d28d9"/>
+    </linearGradient>
+    
+    <!-- Glow effect -->
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="20" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    
+    <!-- Inner shadow -->
+    <radialGradient id="innerShine" cx="30%" cy="30%" r="60%">
+      <stop offset="0%" stop-color="white" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="white" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  
+  <!-- Background circle (orb) -->
+  <circle cx="256" cy="256" r="200" fill="url(#orbGradient)" filter="url(#glow)"/>
+  
+  <!-- Inner shine -->
+  <circle cx="256" cy="256" r="200" fill="url(#innerShine)"/>
+  
+  <!-- Diamond shape (decision symbol) -->
+  <path 
+    d="M256 96 L376 256 L256 416 L136 256 Z" 
+    fill="none" 
+    stroke="white" 
+    stroke-width="24" 
+    stroke-linejoin="round"
+    opacity="0.9"
+  />
+  
+  <!-- Inner diamond -->
+  <path 
+    d="M256 156 L336 256 L256 356 L176 256 Z" 
+    fill="white" 
+    opacity="0.15"
+  />
+  
+  <!-- Center dot -->
+  <circle cx="256" cy="256" r="24" fill="white" opacity="0.95"/>
+</svg>
